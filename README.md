@@ -2,7 +2,7 @@
 
 > **Release:** Australia Patch 3 (AP3) | Count: **Applications:** 27 | **Agentic Workflows:** 67 | **Workflow-Mapped Agents:** 134 | **Orphan Agents:** 124
 
-[Launch Interactive Catalog](https://htmlpreview.github.io/?https://github.com/javerthl/Now-Assist-AI-Agents-list/blob/main/agentic_workflow_mapping_AP3_public.html)
+**[Launch Interactive AI Agents Catalog](https://htmlpreview.github.io/?https://github.com/javerthl/Now-Assist-AI-Agents-list/blob/main/agentic_workflow_mapping_AP3_public.html)**
 
 An interactive web directory showcasing a curated list of **ServiceNow AI Agents**. Built as a single-page HTML application, this repository lets you easily browse, filter, and search ServiceNow's catalog of out-of-box AI agents and their capabilities.
 
